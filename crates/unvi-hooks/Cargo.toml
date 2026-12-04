@@ -1,0 +1,20 @@
+[package]
+name = "unvi-hooks"
+description = "IAT and vtable pointer hooks with explicit lifecycle tracking."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+memchr = "2.8"
+unvi-diagnostics = { path = "../unvi-diagnostics" }
+unvi-memory = { path = "../unvi-memory" }
+
+[dev-dependencies]
+unvi-pe = { path = "../unvi-pe" }
+
+[lints]
+workspace = true
+

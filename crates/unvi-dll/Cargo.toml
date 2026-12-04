@@ -1,0 +1,29 @@
+[package]
+name = "unvi-dll"
+description = "Single native compatibility DLL for GTA VI."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "unvi"
+crate-type = ["cdylib"]
+
+[dependencies]
+unvi-core = { path = "../unvi-core" }
+unvi-diagnostics = { path = "../unvi-diagnostics" }
+unvi-dsp = { path = "../unvi-dsp" }
+unvi-runtime = { path = "../unvi-runtime" }
+unvi-memory = { path = "../unvi-memory" }
+unvi-hooks = { path = "../unvi-hooks" }
+unvi-xg = { path = "../unvi-xg" }
+unvi-xbox = { path = "../unvi-xbox" }
+unvi-graphics = { path = "../unvi-graphics" }
+unvi-shaders = { path = "../unvi-shaders" }
+tracing = "0.1.44"
+
+[lints]
+workspace = true
+

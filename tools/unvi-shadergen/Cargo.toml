@@ -1,0 +1,13 @@
+[package]
+name = "unvi-shadergen"
+description = "Offline: rewrites captured title shaders (GFX10 code) as native HLSL sources."
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Development tool only: never linked into unvi.dll. It reads the console code
+# with VIctory's decoder; what it emits is plain HLSL compiled by DXC.
+[dependencies]
+victory-shader = { path = "../../../VIctory/crates/victory-shader" }
+
+[workspace]

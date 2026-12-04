@@ -1,0 +1,32 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/unvi-core",
+    "crates/unvi-pe",
+    "crates/unvi-diagnostics",
+    "crates/unvi-runtime",
+    "crates/unvi-dsp",
+    "crates/unvi-memory",
+    "crates/unvi-hooks",
+    "crates/unvi-xg",
+    "crates/unvi-xbox",
+    "crates/unvi-xma",
+    "crates/unvi-graphics",
+    "crates/unvi-shaders",
+    "crates/unvi-formats",
+    "crates/unvi-dll",
+    "apps/unvi-patcher",
+]
+default-members = ["apps/unvi-patcher", "crates/unvi-dll"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-or-later"
+publish = false
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+

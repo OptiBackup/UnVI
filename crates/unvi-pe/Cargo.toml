@@ -1,0 +1,15 @@
+[package]
+name = "unvi-pe"
+description = "PE32+ analysis and reversible import retargeting for UnVI."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+object = { version = "0.41.0", default-features = false, features = ["read_core", "pe", "coff", "archive", "std"] }
+
+[lints]
+workspace = true
+

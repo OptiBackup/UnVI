@@ -1,0 +1,12 @@
+[package]
+name = "unvi-xma"
+description = "XMA2 audio frame decoder for UnVI."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+# FFmpeg's WMA Pro decoder (LGPL) through a GPL port; kept apart so the rest of UnVI can use another license.
+license = "GPL-3.0-or-later"
+publish.workspace = true
+
+[lints]
+workspace = true

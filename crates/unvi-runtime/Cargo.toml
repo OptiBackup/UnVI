@@ -1,0 +1,16 @@
+[package]
+name = "unvi-runtime"
+description = "Runtime registry, initialization and dynamic symbol resolution."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+unvi-core = { path = "../unvi-core" }
+unvi-diagnostics = { path = "../unvi-diagnostics" }
+
+[lints]
+workspace = true
+

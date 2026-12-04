@@ -1,0 +1,11 @@
+id = "gta6-xbox-mydump-reference"
+status = "candidate_unconfirmed"
+approved = false
+filename = "game_scarlett_master.exe"
+path = "E:/Juegos/GTA6_XBOX_MYDUMP/game_scarlett_master.exe"
+sha256 = "E95020B2FA4A721DB3DF59FDECF75621730AC559D8835252F6C3B658D5A08993"
+size_bytes = 120181760
+last_write_utc = "2020-01-01T15:00:00Z"
+machine = "AMD64"
+pe_magic = "PE32+"
+reason = "Matches the local dump copies and the Lite Assets original backup. The requested build and Xbox ABI still need verification."

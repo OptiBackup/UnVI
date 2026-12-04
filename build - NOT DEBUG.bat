@@ -1,0 +1,1 @@
+cargo build --locked --profile diag -p victory --features diagnostics --bin victory

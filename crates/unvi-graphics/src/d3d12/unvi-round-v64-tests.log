@@ -1,0 +1,1000 @@
+﻿cargo :    Compiling unvi-graphics v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-graphics)
+En línea: 1 Carácter: 319
++ ... } } }; cargo fmt --all; cargo test --workspace --offline 2>&1 | Out-F ...
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (   Compiling un...\unvi-graphics):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: struct `SectionLocation` is never constructed
+   --> crates\unvi-pe\src\lib.rs:201:8
+    |
+201 | struct SectionLocation {
+    |        ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `unvi-pe` (lib) generated 1 warning
+warning: `unvi-pe` (lib test) generated 1 warning (1 duplicate)
+warning: unnecessary `unsafe` block
+   --> crates\unvi-graphics\src\d3d12\native_constants.rs:298:9
+    |
+298 |         unsafe { create(device, desc, dest) };
+    |         ^^^^^^ unnecessary `unsafe` block
+    |
+    = note: `#[warn(unused_unsafe)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary `unsafe` block
+   --> crates\unvi-graphics\src\d3d12\native_constants.rs:303:9
+    |
+303 |         unsafe { create(device, null_mut(), dest) };
+    |         ^^^^^^ unnecessary `unsafe` block
+
+warning: unnecessary `unsafe` block
+   --> crates\unvi-graphics\src\d3d12\native_constants.rs:307:23
+    |
+307 |         Ok(native) => unsafe { create(device, &native, dest) },
+    |                       ^^^^^^ unnecessary `unsafe` block
+
+warning: constant `SHADOW_ALIGNMENT` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:18:7
+   |
+18 | const SHADOW_ALIGNMENT: usize = 0x1_0000;
+   |       ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `MAX_SHADOW_BYTES` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:20:7
+   |
+20 | const MAX_SHADOW_BYTES: usize = 1 << 30;
+   |       ^^^^^^^^^^^^^^^^
+
+warning: function `shadow_layout` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:40:4
+   |
+40 | fn shadow_layout(end: usize) -> Option<Layout> {
+   |    ^^^^^^^^^^^^^
+
+warning: function `map` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:50:15
+   |
+50 | pub(super) fn map(
+   |               ^^^
+
+warning: constant `SLOT_GET_ADAPTER_LUID` is never used
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:123:7
+    |
+123 | const SLOT_GET_ADAPTER_LUID: usize = 43;
+    |       ^^^^^^^^^^^^^^^^^^^^^
+
+warning: type alias `GetAdapterLuid` is never used
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:171:6
+    |
+171 | type GetAdapterLuid = unsafe extern "system" fn(*mut c_void, *mut u64) -> *mut u64;
+    |      ^^^^^^^^^^^^^^
+
+warning: function `get_adapter_luid` is never used
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:376:27
+    |
+376 | unsafe extern "system" fn get_adapter_luid(this: *mut c_void) -> u64 {
+    |                           ^^^^^^^^^^^^^^^^
+
+warning: function `dirty_ranges` is never used
+  --> crates\unvi-graphics\src\d3d12\buffer_upload.rs:18:15
+   |
+18 | pub(crate) fn dirty_ranges(
+   |               ^^^^^^^^^^^^
+
+warning: function `submit` is never used
+   --> crates\unvi-graphics\src\d3d12\buffer_upload.rs:110:22
+    |
+110 | pub(crate) unsafe fn submit(
+    |                      ^^^^^^
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:830:51
+    |
+830 |                     create_command_list_inherited as usize,
+    |                                                   ^^^^^^^^
+    |
+    = note: `#[warn(function_casts_as_integer)]` on by default
+help: first cast to a pointer `as *const ()`
+    |
+830 |                     create_command_list_inherited as *const () as usize,
+    |                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:834:75
+    |
+834 |                     super::xbox_pipelines::create_graphics_pipeline_state as usize,
+    |                                                                           ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+834 |                     super::xbox_pipelines::create_graphics_pipeline_state as *const () as usize,
+    |                                                                           ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:836:67
+    |
+836 |                 (16, super::xbox_pipelines::create_root_signature as usize),
+    |                                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+836 |                 (16, super::xbox_pipelines::create_root_signature as *const () as usize),
+    |                                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:847:69
+    |
+847 |                     super::xbox_descriptors::create_descriptor_heap as usize,
+    |                                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+847 |                     super::xbox_descriptors::create_descriptor_heap as *const () as usize,
+    |                                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:855:50
+    |
+855 |                     get_resource_allocation_info as usize,
+    |                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+855 |                     get_resource_allocation_info as *const () as usize,
+    |                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:859:48
+    |
+859 |                     get_custom_heap_properties as usize,
+    |                                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+859 |                     get_custom_heap_properties as *const () as usize,
+    |                                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:864:70
+    |
+864 |                 (SLOT_CREATE_COMMAND_QUEUE_X, create_command_queue_x as usize),
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+864 |                 (SLOT_CREATE_COMMAND_QUEUE_X, create_command_queue_x as *const () as usize),
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:865:68
+    |
+865 |                 (SLOT_CREATE_COMMAND_LIST_X, create_command_list_x as usize),
+    |                                                                    ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+865 |                 (SLOT_CREATE_COMMAND_LIST_X, create_command_list_x as *const () as usize),
+    |                                                                    ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:868:70
+    |
+868 |                     super::xbox_signatures::create_command_signature as usize,
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+868 |                     super::xbox_signatures::create_command_signature as *const () as usize,
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:872:60
+    |
+872 |                     super::xbox_samplers::create_sampler_x as usize,
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+872 |                     super::xbox_samplers::create_sampler_x as *const () as usize,
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:876:53
+    |
+876 |                     create_compute_pipeline_state_x as usize,
+    |                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+876 |                     create_compute_pipeline_state_x as *const () as usize,
+    |                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:880:69
+    |
+880 |                     super::xbox_views::create_unordered_access_view as usize,
+    |                                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+880 |                     super::xbox_views::create_unordered_access_view as *const () as usize,
+    |                                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:884:70
+    |
+884 |                     super::xbox_views::create_shader_resource_view_x as usize,
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+884 |                     super::xbox_views::create_shader_resource_view_x as *const () as usize,
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:888:71
+    |
+888 |                     super::xbox_views::create_unordered_access_view_x as usize,
+    |                                                                       ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+888 |                     super::xbox_views::create_unordered_access_view_x as *const () as usize,
+    |                                                                       ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:892:72
+    |
+892 |                     super::xbox_resources::create_committed_resource_x as usize,
+    |                                                                        ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+892 |                     super::xbox_resources::create_committed_resource_x as *const () as usize,
+    |                                                                        ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:896:71
+    |
+896 |                     super::xbox_resources::create_committed_resource3 as usize,
+    |                                                                       ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+896 |                     super::xbox_resources::create_committed_resource3 as *const () as usize,
+    |                                                                       ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:902:60
+    |
+902 |                 (SLOT_UNKNOWN_PIPELINE_B, unknown_pipeline as usize),
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+902 |                 (SLOT_UNKNOWN_PIPELINE_B, unknown_pipeline as *const () as usize),
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:905:46
+    |
+905 |                     set_debug_error_filter_x as usize,
+    |                                              ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+905 |                     set_debug_error_filter_x as *const () as usize,
+    |                                              ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:909:65
+    |
+909 |                     super::xbox_resources::register_page_pool_x as usize,
+    |                                                                 ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+909 |                     super::xbox_resources::register_page_pool_x as *const () as usize,
+    |                                                                 ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:913:67
+    |
+913 |                     super::xbox_resources::unregister_page_pool_x as usize,
+    |                                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+913 |                     super::xbox_resources::unregister_page_pool_x as *const () as usize,
+    |                                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:915:66
+    |
+915 |                 (SLOT_SET_FRAME_INTERVAL_X, set_frame_interval_x as usize),
+    |                                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+915 |                 (SLOT_SET_FRAME_INTERVAL_X, set_frame_interval_x as *const () as usize),
+    |                                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:916:70
+    |
+916 |                 (SLOT_SCHEDULE_FRAME_EVENT_X, schedule_frame_event_x as usize),
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+916 |                 (SLOT_SCHEDULE_FRAME_EVENT_X, schedule_frame_event_x as *const () as usize),
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:919:60
+    |
+919 |                     super::xbox_frames::wait_frame_event_x as usize,
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+919 |                     super::xbox_frames::wait_frame_event_x as *const () as usize,
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:923:64
+    |
+923 |                     super::xbox_frames::get_frame_statistics_x as usize,
+    |                                                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+923 |                     super::xbox_frames::get_frame_statistics_x as *const () as usize,
+    |                                                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:927:51
+    |
+927 |                     get_resource_allocation_info2 as usize,
+    |                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+927 |                     get_resource_allocation_info2 as *const () as usize,
+    |                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:931:68
+    |
+931 |                     super::xbox_pipelines::create_pipeline_state_x as usize,
+    |                                                                    ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+931 |                     super::xbox_pipelines::create_pipeline_state_x as *const () as usize,
+    |                                                                    ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:935:69
+    |
+935 |                     super::xbox_resources::create_placed_resource_x as usize,
+    |                                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+935 |                     super::xbox_resources::create_placed_resource_x as *const () as usize,
+    |                                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_descriptors.rs:418:51
+    |
+418 |                     (SLOT_HEAP_GET_DESC, get_desc as usize),
+    |                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+418 |                     (SLOT_HEAP_GET_DESC, get_desc as *const () as usize),
+    |                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_descriptors.rs:419:61
+    |
+419 |                     (SLOT_HEAP_GET_CPU_START, get_cpu_start as usize),
+    |                                                             ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+419 |                     (SLOT_HEAP_GET_CPU_START, get_cpu_start as *const () as usize),
+    |                                                             ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_descriptors.rs:420:61
+    |
+420 |                     (SLOT_HEAP_GET_GPU_START, get_gpu_start as usize),
+    |                                                             ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+420 |                     (SLOT_HEAP_GET_GPU_START, get_gpu_start as *const () as usize),
+    |                                                             ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:192:50
+    |
+192 |         (SLOT_EXECUTE_INDIRECT, execute_indirect as usize),
+    |                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+192 |         (SLOT_EXECUTE_INDIRECT, execute_indirect as *const () as usize),
+    |                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:193:50
+    |
+193 |         (SLOT_SET_DEPTH_BOUNDS, set_depth_bounds as usize),
+    |                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+193 |         (SLOT_SET_DEPTH_BOUNDS, set_depth_bounds as *const () as usize),
+    |                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:194:55
+    |
+194 |         (SLOT_PIXEL_SHADER_DEPTH_ORDER, ignored_state as usize),
+    |                                                       ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+194 |         (SLOT_PIXEL_SHADER_DEPTH_ORDER, ignored_state as *const () as usize),
+    |                                                       ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:195:60
+    |
+195 |         (SLOT_COPY_TEXTURE_REGION_X, copy_texture_region_x as usize),
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+195 |         (SLOT_COPY_TEXTURE_REGION_X, copy_texture_region_x as *const () as usize),
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:196:48
+    |
+196 |         (SLOT_COPY_RESOURCE_X, copy_resource_x as usize),
+    |                                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+196 |         (SLOT_COPY_RESOURCE_X, copy_resource_x as *const () as usize),
+    |                                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:197:44
+    |
+197 |         (SLOT_DRIVER_HINT_X, driver_hint_x as usize),
+    |                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+197 |         (SLOT_DRIVER_HINT_X, driver_hint_x as *const () as usize),
+    |                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:198:43
+    |
+198 |         (SLOT_SHADING_RATE, ignored_state as usize),
+    |                                           ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+198 |         (SLOT_SHADING_RATE, ignored_state as *const () as usize),
+    |                                           ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:199:44
+    |
+199 |         (SLOT_DISPATCH_MESH, dispatch_mesh as usize),
+    |                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+199 |         (SLOT_DISPATCH_MESH, dispatch_mesh as *const () as usize),
+    |                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:200:32
+    |
+200 |         (SLOT_RESET_X, reset_x as usize),
+    |                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+200 |         (SLOT_RESET_X, reset_x as *const () as usize),
+    |                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:201:47
+    |
+201 |         (SLOT_STATE_FLUSH_HINT, ignored_state as usize),
+    |                                               ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+201 |         (SLOT_STATE_FLUSH_HINT, ignored_state as *const () as usize),
+    |                                               ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:202:46
+    |
+202 |         (SLOT_BARRIER_GROUPS, barrier_groups as usize),
+    |                                              ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+202 |         (SLOT_BARRIER_GROUPS, barrier_groups as *const () as usize),
+    |                                              ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:205:41
+    |
+205 |             super::xbox_abi::list_flush as usize,
+    |                                         ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+205 |             super::xbox_abi::list_flush as *const () as usize,
+    |                                         ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:209:41
+    |
+209 |             super::xbox_abi::list_flush as usize,
+    |                                         ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+209 |             super::xbox_abi::list_flush as *const () as usize,
+    |                                         ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_resources.rs:765:51
+    |
+765 |                 (SLOT_RESOURCE_GET_DESC, get_desc as usize),
+    |                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+765 |                 (SLOT_RESOURCE_GET_DESC, get_desc as *const () as usize),
+    |                                                   ++++++++++++
+
+   Compiling unvi-memory v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-memory)
+warning: constant `SLOT_GET_ADAPTER_LUID` is never used
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:123:7
+    |
+123 | const SLOT_GET_ADAPTER_LUID: usize = 43;
+    |       ^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling unvi-xbox v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-xbox)
+   Compiling unvi-hooks v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-hooks)
+warning: `unvi-graphics` (lib) generated 56 warnings (run `cargo fix --lib -p unvi-graphics` to apply 44 suggestions)
+warning: `unvi-graphics` (lib test) generated 50 warnings (49 duplicates)
+   Compiling unvi-dll v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-dll)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 10.84s
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_core-f9f0df771dbf4b88.exe)
+
+running 12 tests
+test tests::mangled_names_are_encoded_without_loss ... ok
+test tests::acphal_candidate_bindings_are_exported_but_not_globally_redirectable ... ok
+test tests::d3d12_root_signature_wrapper_has_a_candidate_abi ... ok
+test tests::dstorage_factory_alias_is_unique_and_not_redirectable_until_abi_verification ... ok
+test tests::aliases_preserve_module_identity ... ok
+test tests::module_lookup_is_case_insensitive ... ok
+test tests::punctuation_in_module_names_cannot_collapse_to_the_same_alias ... ok
+test tests::xapu_implementations_remain_pending_until_the_gdk_abi_is_verified ... ok
+test tests::xg_candidate_abis_are_confirmed_but_remain_unpatchable_without_sdk_verification ... ok
+test tests::xmem_exports_have_unique_aliases_and_remain_unpatchable_until_abi_verification ... ok
+test tests::ordinal_aliases_are_explicit ... ok
+test tests::provisional_dsp_bindings_are_not_patchable ... ok
+
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_diagnostics-9c783206125c9c67.exe)
+
+running 2 tests
+test tests::metrics_are_monotonic ... ok
+test tests::global_event_buffer_is_bounded_and_orders_concurrent_writes ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi-4829aba5079f08c0.exe)
+
+running 18 tests
+test patches::native_bindings::tests::draw_instanced_preserves_native_arguments ... ok
+test patches::native_clear_binding::tests::address_conversion_preserves_title_offset_and_range ... ok
+test patches::native_present::tests::verified_callsite_offsets ... ok
+test patches::native_shaders::native_root::tests::priv_chunk_requires_a_complete_bounded_container ... ok
+test patches::native_pointer_trace::tests::selector_contract ... ok
+test patches::native_bindings::tests::render_target_binding_forwards_native_abi ... ok
+test patches::native_bindings::tests::heap_call_signature ... ok
+test patches::native_queue::tests::owner_signal_preserves_fence_value_and_hresult ... ok
+test patches::native_queue::tests::submission_patterns_point_at_the_calls ... ok
+test patches::native_descriptor_tables::tests::entry_decoding_matches_copier ... ok
+test patches::native_shaders::tests::input_layout_capture_reads_native_fields ... ok
+test patches::native_shaders::tests::verified_call_offsets_and_rewrite ... ok
+test patches::native_shaders::tests::wrong_stream_shape_is_rejected_before_dereferencing ... ok
+test patches::native_sync::tests::verified_marker_hook_offsets ... ok
+test patches::native_title_fence::tests::exact_fence_call_offsets ... ok
+test patches::native_vertex_upload::tests::title_address_uses_original_32_bit_offset ... ok
+test patches::native_shaders::native_root::tests::conflicting_priv_headers_do_not_identify_the_same_descriptor ... ok
+test tests::d3d12_root_signature_export_returns_a_native_blob ... ok
+
+test result: ok. 18 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_dsp-ff6c85231c750823.exe)
+
+running 3 tests
+test tests::disconnect_rejects_active_streams_without_releasing_the_client ... ok
+test tests::public_status_and_command_layouts_match_the_32_bit_fields ... ok
+test tests::title_style_convolution_stream_completes_with_silence ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_graphics-6c350f882a80dec8.exe)
+
+running 49 tests
+test d3d12::command_tests::host_compute_commands_copy_upload_bytes_to_readback ... ignored, requires a working local D3D12 adapter and driver
+test d3d12::fence::tests::title_cpu_wait_observes_native_queue_signal ... ignored, requires a working local D3D12 adapter
+test d3d12::native_clear_data::tests::transient_vertex_snapshot_gpu_readback ... ignored, requires a native D3D12 adapter
+test d3d12::native_composition::tests::clear_shader_snapshots_render_distinct_colors ... ignored, requires a native D3D12 adapter
+test d3d12::native_composition::tests::fullscreen_scale_readback ... ignored, requires a native D3D12 adapter
+test d3d12::native_composition::tests::present_repeated_rgba8_and_resize ... ignored, requires a native D3D12 adapter and desktop window
+test d3d12::fence::tests::title_cpu_wait_rejects_wrapping_and_removed_device ... ok
+test d3d12::native_constants::tests::title_submission_uploads_changed_constant_blocks ... ignored, requires a working local D3D12 adapter and driver
+test d3d12::native_depth_test::depth_plane_copy_readback ... ignored, requires a native D3D12 adapter
+test d3d12::native_timestamps::tests::native_timestamps_resolve_to_mapped_memory ... ignored, requires a working local D3D12 adapter
+test d3d12::tests::host_d3d12_creates_candidate_startup_queues ... ignored, requires a working local D3D12 adapter and driver
+test d3d12::texture_upload::tests::rgba8_mip_upload_readback ... ignored, requires a working local D3D12 adapter and driver
+test d3d12::debug::tests::callback_records_native_error_details ... ok
+test d3d12::memory_observer::tests::completed_writes_coalesce_adjacent_dirty_ranges ... ok
+test d3d12::native_timestamps::tests::timestamp_indices_are_bounded ... ok
+test d3d12::native_clear_data::tests::clear_contract_matches_only_captured_layout ... ok
+test d3d12::native_sync::tests::marker_addresses_stay_inside_the_native_table ... ok
+test d3d12::tests::candidate_device_iid_matches_windows_sdk_id3d12device11 ... ok
+test d3d12::native_startup_gate::tests::only_verified_published_gate_is_accepted ... ok
+test d3d12::tests::root_capture_preserves_original_registers ... ok
+test d3d12::memory_observer::tests::journal_overflow_requires_a_full_resync ... ok
+test d3d12::memory_observer::tests::kernel_write_preparation_marks_the_destination_dirty ... ok
+test d3d12::memory_observer::tests::write_and_remap_guards_balance_and_advance_generation ... ok
+test d3d12::texture_upload::tests::row_padding_preserves_pixels ... ok
+test d3d12::texture_map::tests::shadow_persists_and_rejects_growth ... ok
+test d3d12::xbox_abi::xbox_shader_tests::only_xbox_bvh_builder_bytecode_is_suppressed ... ok
+test d3d12::native_constants::tests::constant_views_are_aligned_without_crossing_pages ... ok
+test d3d12::xbox_resources::buffer_upload::tests::copies_dirty_bytes_into_default_buffer ... ignored, requires a working local D3D12 adapter and driver
+test d3d12::xbox_descriptors::tests::title_table_handles_map_onto_native_heap ... ok
+test d3d12::xbox_resources::buffer_upload::tests::upload_fence_orders_cross_queue_reader ... ignored, requires a working local D3D12 adapter and driver
+test d3d12::xbox_descriptors::tests::gpu_handle_must_be_aligned_and_inside_heap ... ok
+test d3d12::xbox_pipelines::tests::malformed_streams_are_never_forwarded ... ok
+test d3d12::xbox_resources::tests::depth_pair_is_limited_to_captured_contract ... ok
+test d3d12::native_present_startup::tests::startup_requires_same_resource_queue_and_single_submission ... ok
+test d3d12::xbox_abi::allocation_offsets_reject_invalid_native_sizes ... ok
+test d3d12::xbox_resources::tests::observed_depth_companion_allocation_and_identity ... ignored, requires a working local D3D12 adapter
+test d3d12::xbox_pipelines::tests::xbox_xdat_bitcode_is_not_windows_dxil ... ok
+test d3d12::xbox_resources::tests::placed_buffer_aliases_retire_with_native_references ... ignored, requires a working local D3D12 adapter
+test d3d12::xbox_resources::tests::only_observed_display_contract_starts_as_render_target ... ok
+test d3d12::native_constants::tests::static_index_tables_require_every_index ... ok
+test d3d12::xbox_resources::tests::depth_query_requires_original_constructor_chain ... ok
+test d3d12::xbox_resources::buffer_upload::tests::clips_and_merges_dirty_writes ... ok
+test d3d12::xbox_pipelines::tests::mesh_shaders_take_their_windows_numbers ... ok
+test d3d12::xbox_resources::tests::windows_desc_strips_xbox_flags_and_layouts ... ok
+test d3d12::xbox_samplers::tests::console_descriptions_decode ... ok
+test d3d12::xbox_signatures::tests::single_pass_dispatch_becomes_a_plain_dispatch ... ok
+test d3d12::xbox_views::tests::rebases_raw_and_structured_buffer_views ... ok
+test tests::records_graphics_calls_in_order ... ok
+test d3d12::xbox_frames::tests::origin_waits_hand_out_increasing_tokens ... ok
+
+test result: ok. 34 passed; 0 failed; 15 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_hooks-aae23aa02160ac15.exe)
+
+running 11 tests
+test pattern::tests::finds_d3d12_device_call_in_game_file ... ignored
+test patch::tests::encodes_rel32_and_rejects_far_targets ... ok
+test patch::tests::far_jump_uses_absolute_form ... ok
+test pattern::tests::finds_every_match_with_wildcards ... ok
+test patch::tests::patches_and_restores_bytes ... ok
+test pattern::tests::parses_bytes_and_wildcards ... ok
+test patch::tests::restore_refuses_overwritten_patch ... ok
+test pattern::tests::resolves_rel32_call_target ... ok
+test tests::iat_pointer_hook_installs_and_restores ... ok
+test tests::hook_does_not_overwrite_a_changed_target ... ok
+test pattern::tests::scans_the_current_module ... ok
+
+test result: ok. 10 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_memory-3d5ff249b9401344.exe)
+
+running 20 tests
+test tests::zero_sized_allocations_are_rejected ... ok
+test tests::virtual_allocation_is_readable_and_writable ... ok
+test xmem::tests::default_allocations_honor_xmem_alignment_and_free ... ok
+test xmem::tests::candidate_tools_memory_probe_uses_an_empty_supported_partition ... ok
+test xmem::tests::nonzero_unsupported_tools_transfer_is_rejected ... ok
+test xmem::tests::xmem_physical_pages_copy_to_a_native_d3d12_buffer ... ignored, requires a working local D3D12 adapter and driver
+test xmem::tests::tools_memory_capability_matches_the_candidate_assertion ... ok
+test xmem::tests::virtual_alloc_honors_large_page_alignment_and_address_range ... ok
+test xmem::tests::title_to_system_transfer_updates_the_reported_budget_in_two_mib_pages ... ok
+test xmem::tests::xmem_working_set_layout_matches_the_ported_contract ... ok
+test xmem::tests::zero_length_memory_transfer_is_a_noop_for_all_kinds ... ok
+test xmem::tests::freeing_physical_pages_waits_for_a_live_page_window ... ok
+test xmem::tests::freeing_linear_title_memory_waits_for_an_in_flight_writer ... ok
+test xmem::tests::physical_read_spans_separate_sections_and_rejects_unknown_pages ... ok
+test xmem::tests::overlapping_physical_writers_are_serialized_by_page_id ... ok
+test xmem::tests::freeing_page_numbers_does_not_invalidate_a_live_mapped_view ... ok
+test xmem::tests::physical_pages_are_shared_by_multiple_virtual_views ... ok
+test xmem::tests::physical_write_preflights_all_runs_before_copying ... ok
+test xmem::tests::disjoint_physical_mapping_calls_are_serialized_safely ... ok
+test xmem::tests::scatter_mapping_preserves_requested_page_order_and_unmaps ... ok
+
+test result: ok. 19 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running unittests src\main.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_patcher-7be73ce91c8221c5.exe)
+
+running 2 tests
+test tests::dump_reference_profile_is_unapproved_and_requires_an_exact_fingerprint ... ok
+test tests::only_unredirected_descriptors_require_the_original_module ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_pe-e12ccb6c0fd16304.exe)
+
+running 26 tests
+test image::tests::accepts_section_ending_at_file_boundary ... ok
+test image::tests::accepts_section_with_zero_raw_size ... ok
+test image_layout::tests::data_directory_offsets_are_indexed_from_the_optional_header ... ok
+test image::tests::export_forwarders_are_preserved_as_forwarder_strings ... ok
+test image::tests::every_name_of_a_shared_ordinal_survives ... ok
+test image_layout::tests::data_directory_offset_honours_a_shorter_table ... ok
+test image_layout::tests::data_directory_offset_needs_the_count_and_the_header ... ok
+test image_layout::tests::header_offsets_follow_e_lfanew ... ok
+test tests::signed_images_are_rejected_before_mutation ... ok
+test image_layout::tests::header_offsets_need_the_dos_header ... ok
+test image::tests::rejects_section_extending_beyond_file ... ok
+test image::tests::unused_export_slots_are_not_exports ... ok
+test image_layout::tests::a_data_directory_entry_reads_back_as_the_image_wrote_it ... ok
+test image_layout::tests::a_hostile_e_lfanew_is_passed_on_but_the_readers_refuse_it ... ok
+test image::tests::parses_own_test_binary ... ok
+test image_layout::tests::reads_reject_overflowing_offsets ... ok
+test image_layout::tests::reads_little_endian_values_at_the_edges_of_the_buffer ... ok
+test image::tests::rejects_garbage_without_panicking ... ok
+test image::tests::rva_to_file_offset_maps_entry_point ... ok
+test image::tests::rejects_iat_outside_image ... ok
+test image::tests::rva_to_file_offset_rejects_offsets_past_4_gib ... ok
+test image_layout::tests::constants_match_the_pe32_layout ... ok
+test tests::patch_preserves_iat_rva_and_unpatch_restores_original_bytes ... ok
+test tests::parses_ordinal_imports_and_iat_fallback ... ok
+test tests::parses_import_thunks_and_names_in_a_different_section ... ok
+test tests::parses_delay_imports_and_refuses_a_conflicting_normal_redirect ... ok
+
+test result: ok. 26 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_runtime-c5c2da6f9ccd5d35.exe)
+
+running 6 tests
+test tests::dstorage_factory_with_provisional_abi_is_not_redirected ... ok
+test tests::dynamic_resolver_fails_closed_for_provisional_dsp ... ok
+test tests::xg_symbols_with_provisional_abi_are_not_redirected ... ok
+test tests::shared_unvi_handle_fails_closed_when_source_modules_collide ... ok
+test tests::dynamic_handle_keeps_the_logical_module_identity ... ok
+test tests::xmem_symbols_with_provisional_abi_are_not_redirected ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_shaders-9f7f1ced63217fa2.exe)
+
+running 6 tests
+test native_clear::tests::unrelated_shader_pairs_are_not_replaced ... ok
+test native_clear::tests::native_shaders_are_dxbc_containers ... ok
+test tests::fingerprints_are_stable_and_include_length ... ok
+test native_vertex_color::tests::only_known_pairs_are_accepted ... ok
+test native_depth_copy::tests::unrelated_compute_is_not_selected ... ok
+test native_vertex_color::tests::programs_are_native_dxil ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_xbox-989e12b627fea78d.exe)
+
+running 71 tests
+test acphal::tests::non_cached_only_heap_rejects_cached_requests ... ok
+test acphal::tests::heap_enforces_cached_and_non_cached_capacities ... ok
+test bcpack::tests::bcpack_throughput ... ignored, benchmark
+test bcpack::tests::reference_chunks ... ignored, needs the format tables and reference chunks
+test acphal::tests::candidate_xma_allocation_fits_the_non_cached_pool ... ok
+test acphal::tests::non_cached_request_before_heap_creation_does_not_create_a_cached_default ... ok
+test acphal::tests::full_message_queues_count_drops ... ok
+test acphal::tests::non_cached_allocations_fail_when_the_pool_is_full ... ok
+test acphal::tests::a_loop_skips_subframes_of_its_first_frame ... ok
+test acphal::tests::heap_byte_access_is_bounded_and_copy_owned ... ok
+test acphal::tests::heap_reuses_freed_addresses ... ok
+test dstorage::tests::full_staging_accounting_includes_intermediate_and_scatter ... ok
+test dstorage::tests::a_status_waits_for_every_earlier_read ... ok
+test dstorage::tests::read_bench ... ignored, a benchmark
+test dstorage::tests::a_list_that_changes_during_the_write_has_its_new_pages_written ... ok
+test dstorage::tests::request_layout_is_the_titles ... ok
+test acphal::tests::xma_write_blocks_past_the_ring_end_wrap ... ok
+test acphal::tests::xma_contexts_decode_into_their_output_rings ... ok
+test acphal::tests::heap_maps_every_byte_of_a_block ... ok
+test dstorage::tests::linear_destination_reports_only_the_successful_prefix ... ok
+test acphal::tests::startup_as_fmod_does_it ... ok
+test dstorage::tests::physical_page_destinations ... ok
+test bcpack::tests::the_shipped_tables_parse ... ok
+test dstorage::tests::priorities_share_by_bytes_about_tenfold ... ok
+test acphal::tests::xma_read_blocks_past_the_ring_end_wrap ... ok
+test files::tests::console_game_and_temp_drives_resolve_under_the_configured_roots ... ok
+test files::tests::console_path_parent_components_cannot_escape_the_root ... ok
+test files::tests::ordinary_host_drives_are_not_rewritten ... ok
+test xapu::tests::public_layouts_match_the_reference_contract ... ok
+test bcpack::tests::bc7_dictionary_indices_line_up ... ok
+test xma::tests::a_zero_length_frame_before_the_start_ends_the_search ... ok
+test xma::tests::cached_rotations_match_their_sizes ... ok
+test xma::tests::imdct_throughput ... ignored, benchmark
+test xma::tests::matches_a_reference_decoder ... ignored, needs reference files outside the repository
+test bcpack::tests::malformed_input_is_an_error ... ok
+test bcpack::tests::lanes_take_bytes_in_schedule_order_and_long_fragments ... ok
+test bcpack::tests::bc4_blocks_with_and_without_references ... ok
+test xma::tests::packet_rejects_out_of_range_indices_and_partial_headers ... ok
+test xma::tests::packet_headers_and_frame_walk ... ok
+test xma::tests::walks_saved_streams ... ignored, needs streams outside the repository
+test xapu::tests::decodes_opus_and_preserves_per_stream_queue_semantics ... ok
+test dstorage::tests::memory_sources_inflate_too ... ok
+test xapu::tests::rejects_out_of_range_buffers_and_reports_small_output ... ok
+test dstorage::tests::staging_bounds_compressed_bytes_in_flight ... ok
+test xapu::tests::deinterleaved_output_preserves_channel_order_with_unaligned_buffers ... ok
+test xma::tests::payload_bytes_match_bit_reads_at_packet_edges ... ok
+test dstorage::tests::a_full_queue_submits_itself ... ok
+test bcpack::tests::bc7_mode6_block ... ok
+test xma::tests::the_frame_after_continuation_packets_starts_in_the_next_packet_with_frames ... ok
+test dstorage::tests::every_way_of_reading_gives_the_same_bytes ... ok
+test xma::tests::noise_frames_with_bit_counts_past_the_data ... ok
+test xma::tests::fast_imdct_matches_the_direct_sum ... ok
+test dstorage::tests::zlib_inflate_handles_short_exact_empty_and_bad_streams ... ok
+test dstorage::tests::bcpack_requests_unpack_into_the_destination ... ok
+test dstorage::tests::statuses_complete_in_order_with_the_first_failure ... ok
+test dstorage::tests::a_read_into_memory_guarded_for_a_moment_is_tried_again ... ok
+test dstorage::tests::zlib_then_bcpack ... ok
+test dstorage::tests::a_closed_queue_completes_nothing ... ok
+test dstorage::tests::zlib_into_pages_in_place_and_across_allocations ... ok
+test dstorage::tests::half_a_queue_waits_for_the_submit ... ok
+test dstorage::tests::raw_and_zlib_reads_from_a_file ... ok
+test xma::tests::noise_offsets_read_a_frame_or_nothing ... ok
+test xma::tests::noise_frames_decode_to_a_frame_of_samples ... ok
+test xma::tests::imdct_and_window_reconstruct_a_signal ... ok
+test xma::tests::tabled_imdct_gives_the_same_bits ... ok
+test bcpack::tests::every_layout_round_trips_through_the_lanes ... ok
+test xma::tests::noise_packets_walk_and_decode ... ok
+test bcpack::tests::noise_never_panics ... ok
+test bcpack::tests::bc7_rotation_applies_only_to_modes_4_and_5 ... ok
+test bcpack::tests::bucket_lookup_matches_a_scan_of_the_starts ... ok
+test bcpack::tests::payload_step_matches_the_reference_decode ... ok
+
+test result: ok. 65 passed; 0 failed; 6 ignored; 0 measured; 0 filtered out; finished in 10.58s
+
+     Running unittests src\lib.rs (C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\debug\deps\unvi_xg-9992d9e017f9f810.exe)
+
+running 24 tests
+test texture::tests::bad_descriptions_and_buffers_are_refused ... ok
+test texture::tests::hand_checked_addresses ... ok
+test texture::tests::depth_pitch_rejects_overlapping_detile ... ok
+test texture::tests::depth_pitch_accepts_exact_and_padded_slices ... ok
+test texture::tests::depth_stencil_is_two_planes ... ok
+test texture::tests::blocks_hold_their_size_in_elements ... ok
+test texture::tests::extents_past_the_hardware_limit_are_invalid ... ok
+test texture::tests::deep_volumes_keep_their_chain_in_each_slabs_tail ... ok
+test texture::tests::linear_layouts_require_one_sample ... ok
+test texture::tests::mip_tail_comes_first ... ok
+test texture::tests::texture_copies_reject_overflowing_pitches ... ok
+test texture::tests::depth_pitch_rejects_overlapping_tile ... ok
+test texture::tests::volume_copy_rejects_overflowing_depth_pitch ... ok
+test xg::tests::candidate_resource_and_layout_abi_sizes_are_stable ... ok
+test xg::tests::element_offsets_follow_the_layout ... ok
+test xg::tests::bad_descriptions_fail ... ok
+test xg::tests::suggestions_follow_the_use ... ok
+test texture::tests::layouts_share_identical_swizzle_tables ... ok
+test xg::tests::layout_and_copies_through_the_object ... ok
+test texture::tests::partial_mip_spans_cover_every_element_including_shared_tails ... ok
+test texture::tests::smaller_mips_need_only_the_start_of_the_texture ... ok
+test texture::tests::addresses_are_a_bijection_and_copies_round_trip ... ok
+test texture::tests::layouts_match_addrlib ... ok
+test texture::tests::tiled_chunks_match_element_offsets_with_odd_row_pitches ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.13s
+
+   Doc-tests unvi_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_diagnostics
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_dsp
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_graphics
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_hooks
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_memory
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_pe
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_runtime
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_shaders
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_xbox
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests unvi_xg
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

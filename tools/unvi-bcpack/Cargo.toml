@@ -1,0 +1,13 @@
+[package]
+name = "unvi-bcpack"
+description = "Offline: unpacks observed BCPack ranges into plain BC blocks for native DirectStorage sidecars."
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Development tool only: never linked into unvi.dll. Its output is recompressed
+# with the official GDeflate codec and read back by Windows DirectStorage.
+[dependencies]
+unvi-formats = { path = "../../crates/unvi-formats" }
+
+[workspace]

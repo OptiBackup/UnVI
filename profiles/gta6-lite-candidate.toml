@@ -1,0 +1,12 @@
+id = "gta6-lite-assets-2026-11-27-candidate"
+status = "candidate_unconfirmed"
+approved = false
+filename = "game_scarlett_master.exe"
+path = "E:/Juegos/GTA 6 LITE ASSETS/game_scarlett_master.exe"
+sha256 = "259585CD6F647216950033BB8F1BA501690E4ABBAD8BBC81747D5A53D38C5509"
+size_bytes = 120181760
+last_write_utc = "2026-11-27T22:55:37Z"
+machine = "AMD64"
+pe_magic = "PE32+"
+reason = "Candidate only: the requested GameScarlet.exe filename has not been located."
+

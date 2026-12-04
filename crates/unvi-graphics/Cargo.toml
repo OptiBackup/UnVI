@@ -1,0 +1,24 @@
+[package]
+name = "unvi-graphics"
+description = "D3D12/Xbox graphics-call instrumentation."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+unvi-diagnostics = { path = "../unvi-diagnostics" }
+unvi-shaders = { path = "../unvi-shaders" }
+unvi-xg = { path = "../unvi-xg" }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemInformation",
+] }
+
+[lints]
+workspace = true
+

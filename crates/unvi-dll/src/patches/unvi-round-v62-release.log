@@ -1,0 +1,570 @@
+﻿cargo :    Compiling unvi-graphics v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-graphics)
+En línea: 1 Carácter: 838
++ ... tContext }; cargo build --release --target x86_64-pc-windows-msvc -p  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (   Compiling un...\unvi-graphics):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: struct `SectionLocation` is never constructed
+   --> crates\unvi-pe\src\lib.rs:201:8
+    |
+201 | struct SectionLocation {
+    |        ^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `unvi-pe` (lib) generated 1 warning
+warning: constant `SHADOW_ALIGNMENT` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:18:7
+   |
+18 | const SHADOW_ALIGNMENT: usize = 0x1_0000;
+   |       ^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `MAX_SHADOW_BYTES` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:20:7
+   |
+20 | const MAX_SHADOW_BYTES: usize = 1 << 30;
+   |       ^^^^^^^^^^^^^^^^
+
+warning: function `shadow_layout` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:40:4
+   |
+40 | fn shadow_layout(end: usize) -> Option<Layout> {
+   |    ^^^^^^^^^^^^^
+
+warning: function `map` is never used
+  --> crates\unvi-graphics\src\d3d12\texture_map.rs:50:15
+   |
+50 | pub(super) fn map(
+   |               ^^^
+
+warning: constant `SLOT_GET_ADAPTER_LUID` is never used
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:123:7
+    |
+123 | const SLOT_GET_ADAPTER_LUID: usize = 43;
+    |       ^^^^^^^^^^^^^^^^^^^^^
+
+warning: type alias `GetAdapterLuid` is never used
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:171:6
+    |
+171 | type GetAdapterLuid = unsafe extern "system" fn(*mut c_void, *mut u64) -> *mut u64;
+    |      ^^^^^^^^^^^^^^
+
+warning: function `get_adapter_luid` is never used
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:376:27
+    |
+376 | unsafe extern "system" fn get_adapter_luid(this: *mut c_void) -> u64 {
+    |                           ^^^^^^^^^^^^^^^^
+
+warning: function `dirty_ranges` is never used
+  --> crates\unvi-graphics\src\d3d12\buffer_upload.rs:18:15
+   |
+18 | pub(crate) fn dirty_ranges(
+   |               ^^^^^^^^^^^^
+
+warning: function `submit` is never used
+   --> crates\unvi-graphics\src\d3d12\buffer_upload.rs:110:22
+    |
+110 | pub(crate) unsafe fn submit(
+    |                      ^^^^^^
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:830:51
+    |
+830 |                     create_command_list_inherited as usize,
+    |                                                   ^^^^^^^^
+    |
+    = note: `#[warn(function_casts_as_integer)]` on by default
+help: first cast to a pointer `as *const ()`
+    |
+830 |                     create_command_list_inherited as *const () as usize,
+    |                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:834:75
+    |
+834 |                     super::xbox_pipelines::create_graphics_pipeline_state as usize,
+    |                                                                           ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+834 |                     super::xbox_pipelines::create_graphics_pipeline_state as *const () as usize,
+    |                                                                           ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:836:67
+    |
+836 |                 (16, super::xbox_pipelines::create_root_signature as usize),
+    |                                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+836 |                 (16, super::xbox_pipelines::create_root_signature as *const () as usize),
+    |                                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:847:69
+    |
+847 |                     super::xbox_descriptors::create_descriptor_heap as usize,
+    |                                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+847 |                     super::xbox_descriptors::create_descriptor_heap as *const () as usize,
+    |                                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:855:50
+    |
+855 |                     get_resource_allocation_info as usize,
+    |                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+855 |                     get_resource_allocation_info as *const () as usize,
+    |                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:859:48
+    |
+859 |                     get_custom_heap_properties as usize,
+    |                                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+859 |                     get_custom_heap_properties as *const () as usize,
+    |                                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:864:70
+    |
+864 |                 (SLOT_CREATE_COMMAND_QUEUE_X, create_command_queue_x as usize),
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+864 |                 (SLOT_CREATE_COMMAND_QUEUE_X, create_command_queue_x as *const () as usize),
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:865:68
+    |
+865 |                 (SLOT_CREATE_COMMAND_LIST_X, create_command_list_x as usize),
+    |                                                                    ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+865 |                 (SLOT_CREATE_COMMAND_LIST_X, create_command_list_x as *const () as usize),
+    |                                                                    ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:868:70
+    |
+868 |                     super::xbox_signatures::create_command_signature as usize,
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+868 |                     super::xbox_signatures::create_command_signature as *const () as usize,
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:872:60
+    |
+872 |                     super::xbox_samplers::create_sampler_x as usize,
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+872 |                     super::xbox_samplers::create_sampler_x as *const () as usize,
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:876:53
+    |
+876 |                     create_compute_pipeline_state_x as usize,
+    |                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+876 |                     create_compute_pipeline_state_x as *const () as usize,
+    |                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:880:69
+    |
+880 |                     super::xbox_views::create_unordered_access_view as usize,
+    |                                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+880 |                     super::xbox_views::create_unordered_access_view as *const () as usize,
+    |                                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:884:70
+    |
+884 |                     super::xbox_views::create_shader_resource_view_x as usize,
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+884 |                     super::xbox_views::create_shader_resource_view_x as *const () as usize,
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:888:71
+    |
+888 |                     super::xbox_views::create_unordered_access_view_x as usize,
+    |                                                                       ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+888 |                     super::xbox_views::create_unordered_access_view_x as *const () as usize,
+    |                                                                       ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:892:72
+    |
+892 |                     super::xbox_resources::create_committed_resource_x as usize,
+    |                                                                        ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+892 |                     super::xbox_resources::create_committed_resource_x as *const () as usize,
+    |                                                                        ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:896:71
+    |
+896 |                     super::xbox_resources::create_committed_resource3 as usize,
+    |                                                                       ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+896 |                     super::xbox_resources::create_committed_resource3 as *const () as usize,
+    |                                                                       ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:902:60
+    |
+902 |                 (SLOT_UNKNOWN_PIPELINE_B, unknown_pipeline as usize),
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+902 |                 (SLOT_UNKNOWN_PIPELINE_B, unknown_pipeline as *const () as usize),
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:905:46
+    |
+905 |                     set_debug_error_filter_x as usize,
+    |                                              ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+905 |                     set_debug_error_filter_x as *const () as usize,
+    |                                              ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:909:65
+    |
+909 |                     super::xbox_resources::register_page_pool_x as usize,
+    |                                                                 ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+909 |                     super::xbox_resources::register_page_pool_x as *const () as usize,
+    |                                                                 ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:913:67
+    |
+913 |                     super::xbox_resources::unregister_page_pool_x as usize,
+    |                                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+913 |                     super::xbox_resources::unregister_page_pool_x as *const () as usize,
+    |                                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:915:66
+    |
+915 |                 (SLOT_SET_FRAME_INTERVAL_X, set_frame_interval_x as usize),
+    |                                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+915 |                 (SLOT_SET_FRAME_INTERVAL_X, set_frame_interval_x as *const () as usize),
+    |                                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:916:70
+    |
+916 |                 (SLOT_SCHEDULE_FRAME_EVENT_X, schedule_frame_event_x as usize),
+    |                                                                      ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+916 |                 (SLOT_SCHEDULE_FRAME_EVENT_X, schedule_frame_event_x as *const () as usize),
+    |                                                                      ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:919:60
+    |
+919 |                     super::xbox_frames::wait_frame_event_x as usize,
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+919 |                     super::xbox_frames::wait_frame_event_x as *const () as usize,
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:923:64
+    |
+923 |                     super::xbox_frames::get_frame_statistics_x as usize,
+    |                                                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+923 |                     super::xbox_frames::get_frame_statistics_x as *const () as usize,
+    |                                                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:927:51
+    |
+927 |                     get_resource_allocation_info2 as usize,
+    |                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+927 |                     get_resource_allocation_info2 as *const () as usize,
+    |                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:931:68
+    |
+931 |                     super::xbox_pipelines::create_pipeline_state_x as usize,
+    |                                                                    ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+931 |                     super::xbox_pipelines::create_pipeline_state_x as *const () as usize,
+    |                                                                    ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_abi.rs:935:69
+    |
+935 |                     super::xbox_resources::create_placed_resource_x as usize,
+    |                                                                     ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+935 |                     super::xbox_resources::create_placed_resource_x as *const () as usize,
+    |                                                                     ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_descriptors.rs:349:51
+    |
+349 |                     (SLOT_HEAP_GET_DESC, get_desc as usize),
+    |                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+349 |                     (SLOT_HEAP_GET_DESC, get_desc as *const () as usize),
+    |                                                   ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_descriptors.rs:350:61
+    |
+350 |                     (SLOT_HEAP_GET_CPU_START, get_cpu_start as usize),
+    |                                                             ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+350 |                     (SLOT_HEAP_GET_CPU_START, get_cpu_start as *const () as usize),
+    |                                                             ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_descriptors.rs:351:61
+    |
+351 |                     (SLOT_HEAP_GET_GPU_START, get_gpu_start as usize),
+    |                                                             ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+351 |                     (SLOT_HEAP_GET_GPU_START, get_gpu_start as *const () as usize),
+    |                                                             ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:192:50
+    |
+192 |         (SLOT_EXECUTE_INDIRECT, execute_indirect as usize),
+    |                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+192 |         (SLOT_EXECUTE_INDIRECT, execute_indirect as *const () as usize),
+    |                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:193:50
+    |
+193 |         (SLOT_SET_DEPTH_BOUNDS, set_depth_bounds as usize),
+    |                                                  ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+193 |         (SLOT_SET_DEPTH_BOUNDS, set_depth_bounds as *const () as usize),
+    |                                                  ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:194:55
+    |
+194 |         (SLOT_PIXEL_SHADER_DEPTH_ORDER, ignored_state as usize),
+    |                                                       ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+194 |         (SLOT_PIXEL_SHADER_DEPTH_ORDER, ignored_state as *const () as usize),
+    |                                                       ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:195:60
+    |
+195 |         (SLOT_COPY_TEXTURE_REGION_X, copy_texture_region_x as usize),
+    |                                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+195 |         (SLOT_COPY_TEXTURE_REGION_X, copy_texture_region_x as *const () as usize),
+    |                                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:196:48
+    |
+196 |         (SLOT_COPY_RESOURCE_X, copy_resource_x as usize),
+    |                                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+196 |         (SLOT_COPY_RESOURCE_X, copy_resource_x as *const () as usize),
+    |                                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:197:44
+    |
+197 |         (SLOT_DRIVER_HINT_X, driver_hint_x as usize),
+    |                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+197 |         (SLOT_DRIVER_HINT_X, driver_hint_x as *const () as usize),
+    |                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:198:43
+    |
+198 |         (SLOT_SHADING_RATE, ignored_state as usize),
+    |                                           ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+198 |         (SLOT_SHADING_RATE, ignored_state as *const () as usize),
+    |                                           ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:199:44
+    |
+199 |         (SLOT_DISPATCH_MESH, dispatch_mesh as usize),
+    |                                            ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+199 |         (SLOT_DISPATCH_MESH, dispatch_mesh as *const () as usize),
+    |                                            ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:200:32
+    |
+200 |         (SLOT_RESET_X, reset_x as usize),
+    |                                ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+200 |         (SLOT_RESET_X, reset_x as *const () as usize),
+    |                                ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:201:47
+    |
+201 |         (SLOT_STATE_FLUSH_HINT, ignored_state as usize),
+    |                                               ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+201 |         (SLOT_STATE_FLUSH_HINT, ignored_state as *const () as usize),
+    |                                               ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:202:46
+    |
+202 |         (SLOT_BARRIER_GROUPS, barrier_groups as usize),
+    |                                              ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+202 |         (SLOT_BARRIER_GROUPS, barrier_groups as *const () as usize),
+    |                                              ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:205:41
+    |
+205 |             super::xbox_abi::list_flush as usize,
+    |                                         ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+205 |             super::xbox_abi::list_flush as *const () as usize,
+    |                                         ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_lists.rs:209:41
+    |
+209 |             super::xbox_abi::list_flush as usize,
+    |                                         ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+209 |             super::xbox_abi::list_flush as *const () as usize,
+    |                                         ++++++++++++
+
+warning: direct cast of function item into an integer
+   --> crates\unvi-graphics\src\d3d12\xbox_resources.rs:765:51
+    |
+765 |                 (SLOT_RESOURCE_GET_DESC, get_desc as usize),
+    |                                                   ^^^^^^^^
+    |
+help: first cast to a pointer `as *const ()`
+    |
+765 |                 (SLOT_RESOURCE_GET_DESC, get_desc as *const () as usize),
+    |                                                   ++++++++++++
+
+   Compiling unvi-memory v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-memory)
+   Compiling unvi-xbox v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-xbox)
+   Compiling unvi-hooks v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-hooks)
+warning: `unvi-graphics` (lib) generated 53 warnings (run `cargo fix --lib -p unvi-graphics` to apply 44 suggestions)
+   Compiling unvi-dll v0.1.0 (C:\Users\Tomas\OneDrive\Escritorio\GTA &\UnVI\crates\unvi-dll)
+warning: linker stdout: Creando biblioteca C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\x86_64-pc-windows-msvc\release\deps\unvi.dll.lib y objeto C:\Users\Tomas\OneDrive\Escritorio\GTA 
+&\UnVI\target\x86_64-pc-windows-msvc\release\deps\unvi.dll.exp
+  |
+  = note: `#[warn(linker_messages)]` on by default
+
+warning: `unvi-dll` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 10.60s

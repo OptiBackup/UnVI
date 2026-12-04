@@ -1,0 +1,11 @@
+[package]
+name = "unvi-formats"
+description = "Offline decoders for console data formats (BCPack)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
